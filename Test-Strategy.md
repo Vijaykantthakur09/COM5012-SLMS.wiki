@@ -13,9 +13,9 @@ Each functional requirement was tested using valid and invalid inputs to verify:
 * Correct system responses
 
 
-2. Test Cases
+## 2. Test Cases
 
-**Borrowing Test **
+**Borrowing Test**
 
 | Test ID | Scenario | Input | Expected Result | Actual Result | Status |
 |---------|----------|--------|----------------|---------------|--------|
