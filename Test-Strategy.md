@@ -25,7 +25,7 @@ Each functional requirement was tested using valid and invalid inputs to verify:
 | T4 | Borrow already borrowed book | Borrow same book twice | Book not available | Correct message shown | Pass |
 
 
-**Return Test **
+**Return Test**
 
 | Test ID | Scenario | Input | Expected Result | Actual Result | Status |
 |---------|----------|--------|----------------|---------------|--------|
@@ -33,7 +33,8 @@ Each functional requirement was tested using valid and invalid inputs to verify:
 | T6 | Return book not borrowed by member | Book ID not in borrowed list | Error message shown | Correct message displayed | Pass |
 
 
-**Reservation Test **
+
+**Reservation Test**
 
 | Test ID | Scenario | Input | Expected Result | Actual Result | Status |
 |---------|----------|--------|----------------|---------------|--------|
@@ -43,7 +44,7 @@ Each functional requirement was tested using valid and invalid inputs to verify:
 
 
 
-**Search Test **
+**Search Test**
 
 | Test ID | Scenario | Input | Expected Result | Actual Result | Status |
 |---------|----------|--------|----------------|---------------|--------|
@@ -53,7 +54,7 @@ Each functional requirement was tested using valid and invalid inputs to verify:
 
 
 
-**Overdue Test Report **
+**Overdue Test Report**
 
 | Test ID | Scenario | Input | Expected Result | Actual Result | Status |
 |---------|----------|--------|----------------|---------------|--------|
