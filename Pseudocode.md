@@ -92,7 +92,6 @@ END FUNCTION
 
 # LibrarySystem.ReturnBook(memberId, bookId)
 
-
 FUNCTION ReturnBook(memberId, bookId)
     member = find member by memberId
     IF member not found THEN RETURN "Member not found"
@@ -109,6 +108,7 @@ FUNCTION ReturnBook(memberId, bookId)
 
     RETURN "Returned"
 END FUNCTION
+
 
 
 # LibrarySystem.ReserveBook(bookId)
