@@ -86,7 +86,7 @@ FUNCTION BorrowBook(memberId, bookId)
     member.AddBorrowedBook(bookId)
 
     Return "Borrowed (due date shown)"
-ENd FUNCTION
+END FUNCTION
 
 
 
