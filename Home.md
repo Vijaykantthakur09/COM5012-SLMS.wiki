@@ -1,8 +1,8 @@
-# Smart Library Management System (SLMS)
-
-
 -- By Vijay Kant Thakur Lohar
-     (st id: 22328476)
+    (st id: 22328476)
+
+
+# Smart Library Management System (SLMS)
 
 
 ## Overview
