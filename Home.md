@@ -1,5 +1,10 @@
 # Smart Library Management System (SLMS)
 
+
+-- By Vijay Kant Thakur Lohar
+     (st id: 22328476)
+
+
 ## Overview
 The Smart Library Management System (SLMS) is an object-oriented software system developed to support the management of library operations. The system allows members to search, borrow, return, and reserve books while maintaining an organised record of library resources.
 
@@ -79,8 +84,7 @@ The main purpose of this project is to demonstrate how object-oriented programmi
 - GitHub
 - UML Class Diagrams
 
--- By Vijay Kant Thakur Lohar
-     (st id: 22328476)
+
 ---
 
 ## Repository Structure
