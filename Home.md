@@ -91,7 +91,7 @@ The main purpose of this project is to demonstrate how object-oriented programmi
 
 The repository contains the following sections:
 
-- **PseudoCode** – Implementation of the Smart Library Management System.
+- **Source Code** – Implementation of the Smart Library Management System.
 - **Wiki** – Documentation including system design, pseudo-code, and testing.
 - **Class Diagram** – UML diagram representing the system architecture.
 
